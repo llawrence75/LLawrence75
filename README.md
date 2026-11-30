@@ -45,7 +45,7 @@
 | **[DHCP/DHCPv6](https://afterfiveyears.life)**   | DHCP/DHCPv6 configuration on Cisco, Juniper, Linux OS and Windows Server OS.  |
 | **[DMVPN](https://stackxapp.com)**               | Hub and two spoke site DMVPN configuration on Cisco OS.      |
 | **[BGP (eBGP/iBGP)](https://nisarg.is-a.dev)** | From 3 router to 25 router BGP Route-Reflector and Confederation Lab. |
-| **[EIGRP](https://afterfiveyears.life)**   | EIGRP lab with Route-Redistribution and Route-Tagging.  |
+| **[EIGRP](https://github.com/llawrence75/LLawrence75/blob/98f331c772e03caed9f018477a39c5cc3969a2a0/Network%20Images/EIGRP/EIGRP.png)**   | EIGRP lab with Route-Redistribution and Route-Tagging.  |
 | **[IS-IS](https://stackxapp.com)**               | IS-IS configuration on Cisco, Huawei and Juniper devices.   |
 | **[MPLS](https://nisarg.is-a.dev)** | MPLS configuration on Cisco, Juniper running IS-IS or OSPF.     |
 | **[Nexus vPC](https://afterfiveyears.life)**   | A platform for analyzing and reflecting on your life decisions.  |
