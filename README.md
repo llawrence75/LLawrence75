@@ -48,7 +48,7 @@
 | **[EIGRP](https://github.com/llawrence75/LLawrence75/blob/98f331c772e03caed9f018477a39c5cc3969a2a0/Network%20Images/EIGRP/EIGRP.png)**   | EIGRP lab with Route-Redistribution and Route-Tagging.  |
 | **[IS-IS](https://github.com/llawrence75/LLawrence75/blob/c036ad9637d4fe9ae654ae6a0b7eb97d963e0d1c/Network%20Images/IS-IS/Cisco%20IS-IS.png)**               | IS-IS configuration on Cisco, Huawei and Juniper devices.   |
 | **[MPLS](https://github.com/llawrence75/LLawrence75/blob/c036ad9637d4fe9ae654ae6a0b7eb97d963e0d1c/Network%20Images/MPLS/MPLS.png)** | MPLS configuration on Cisco, Juniper running IS-IS or OSPF.     |
-| **[Nexus vPC](https://afterfiveyears.life)**   | A platform for analyzing and reflecting on your life decisions.  |
+| **[Nexus vPC](https://github.com/llawrence75/LLawrence75/blob/c46ed6e0b160c1ab5112d1de57a11a0c92a7f8c1/Network%20Images/Nexus%20vPC/Nexus%20vPC.png)**   | A platform for analyzing and reflecting on your life decisions.  |
 | **[OSPF](https://github.com/llawrence75/LLawrence75/blob/c036ad9637d4fe9ae654ae6a0b7eb97d963e0d1c/Network%20Images/OSPF/Juniper%20OSPF.png)**               | 10 router OSPF lab on Cisco, Huawei and Juniper devices.     |
 | **[Route-Redistribution](https://github.com/llawrence75/LLawrence75/blob/c036ad9637d4fe9ae654ae6a0b7eb97d963e0d1c/Network%20Images/Cisco%20Route-Redist/Cisco%20Route-Redistribution.png)** | 16 device Route-Redistribution lab on Cisco and Juniper.     |
 | **[Site-to-Site VPN](https://github.com/llawrence75/LLawrence75/blob/c036ad9637d4fe9ae654ae6a0b7eb97d963e0d1c/Network%20Images/Site-to-Site%20VPN/Cisco%20ASAv%20Site-to-Site%20VPN.png)**   | Site-to-Site VPN configuration on Cisco ASA and Juniper Palo Alto.  |
