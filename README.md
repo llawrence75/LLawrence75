@@ -33,7 +33,6 @@
   <img src="https://credly.com" alt="Cisco Certified Network Professional Enterprise" width="200" height="200">
 </a>
 
-
 ---
 
 ### 📂 My Projects
