@@ -29,10 +29,9 @@
 
  <b><h3>[Certifications]</b></h3>
 
-  <a href="https://credly.com" target="_blank" rel="noopener noreferrer">
+|  <a href="https://credly.com" target="_blank" rel="noopener noreferrer">
   <img src="https://credly.com" alt="Cisco Certified Network Professional Enterprise" width="200" height="200">
-</a>
-
+</a>  |  https://cp.certmetrics.com/juniper/en/credentials/status/2951854  |
 
 ---
 
