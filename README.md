@@ -42,15 +42,15 @@
  
 | Project                                           | Description                                                                 |
 | :------------------------------------------------ | :-------------------------------------------------------------------------- |
-| **[DHCP/DHCPv6](https://afterfiveyears.life)**   | DHCP/DHCPv6 configuration on Cisco, Juniper, Linux OS and Windows Server OS.  |
-| **[DMVPN](https://stackxapp.com)**               | Hub and two spoke site DMVPN configuration on Cisco OS.      |
-| **[BGP (eBGP/iBGP)](https://nisarg.is-a.dev)** | From 3 router to 25 router BGP Route-Reflector and Confederation Lab. |
+| **[DHCP/DHCPv6](https://github.com/llawrence75/LLawrence75/blob/c036ad9637d4fe9ae654ae6a0b7eb97d963e0d1c/Network%20Images/DHCP/DHCP.png)**   | DHCP/DHCPv6 configuration on Cisco, Juniper, Linux OS and Windows Server OS.  |
+| **[DMVPN](https://github.com/llawrence75/LLawrence75/blob/c036ad9637d4fe9ae654ae6a0b7eb97d963e0d1c/Network%20Images/DMVPN/DMVPN.png)**               | Hub and two spoke site DMVPN configuration on Cisco OS.      |
+| **[BGP (eBGP/iBGP)](https://github.com/llawrence75/LLawrence75/blob/c036ad9637d4fe9ae654ae6a0b7eb97d963e0d1c/Network%20Images/BGP/Cisco%20BGP.png)** | From 3 router to 25 router BGP Route-Reflector and Confederation Lab. |
 | **[EIGRP](https://github.com/llawrence75/LLawrence75/blob/98f331c772e03caed9f018477a39c5cc3969a2a0/Network%20Images/EIGRP/EIGRP.png)**   | EIGRP lab with Route-Redistribution and Route-Tagging.  |
-| **[IS-IS](https://stackxapp.com)**               | IS-IS configuration on Cisco, Huawei and Juniper devices.   |
-| **[MPLS](https://nisarg.is-a.dev)** | MPLS configuration on Cisco, Juniper running IS-IS or OSPF.     |
+| **[IS-IS](https://github.com/llawrence75/LLawrence75/blob/c036ad9637d4fe9ae654ae6a0b7eb97d963e0d1c/Network%20Images/IS-IS/Cisco%20IS-IS.png)**               | IS-IS configuration on Cisco, Huawei and Juniper devices.   |
+| **[MPLS](https://github.com/llawrence75/LLawrence75/blob/c036ad9637d4fe9ae654ae6a0b7eb97d963e0d1c/Network%20Images/MPLS/MPLS.png)** | MPLS configuration on Cisco, Juniper running IS-IS or OSPF.     |
 | **[Nexus vPC](https://afterfiveyears.life)**   | A platform for analyzing and reflecting on your life decisions.  |
-| **[OSPF](https://stackxapp.com)**               | 10 router OSPF lab on Cisco, Huawei and Juniper devices.     |
-| **[Route-Redistribution](https://nisarg.is-a.dev)** | 16 device Route-Redistribution lab on Cisco and Juniper.     |
-| **[Site-to-Site VPN](https://afterfiveyears.life)**   | Site-to-Site VPN configuration on Cisco ASA and Juniper Palo Alto.  |
+| **[OSPF](https://github.com/llawrence75/LLawrence75/blob/c036ad9637d4fe9ae654ae6a0b7eb97d963e0d1c/Network%20Images/OSPF/Juniper%20OSPF.png)**               | 10 router OSPF lab on Cisco, Huawei and Juniper devices.     |
+| **[Route-Redistribution](https://github.com/llawrence75/LLawrence75/blob/c036ad9637d4fe9ae654ae6a0b7eb97d963e0d1c/Network%20Images/Cisco%20Route-Redist/Cisco%20Route-Redistribution.png)** | 16 device Route-Redistribution lab on Cisco and Juniper.     |
+| **[Site-to-Site VPN](https://github.com/llawrence75/LLawrence75/blob/c036ad9637d4fe9ae654ae6a0b7eb97d963e0d1c/Network%20Images/Site-to-Site%20VPN/Cisco%20ASAv%20Site-to-Site%20VPN.png)**   | Site-to-Site VPN configuration on Cisco ASA and Juniper Palo Alto.  |
 
 ---
