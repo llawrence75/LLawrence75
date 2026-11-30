@@ -33,10 +33,6 @@
   <img src="https://credly.com" alt="Cisco Certified Network Professional Enterprise" width="200" height="200">
 </a>
 
-![BTCS](https://img.shields.io/badge/Code-BTCS-informational?style=flat&logo=python&logoColor=white&color=6aa6f8)
-![DVEP](https://img.shields.io/badge/Code-DVEP-informational?style=flat&logo=rust&logoColor=white&color=6aa6f8)
-![Cisco](https://img.shields.io/badge/Code-Cisco-informational?style=flat&logo=go&logoColor=white&color=6aa6f8)
-![Juniper](https://img.shields.io/badge/Code-Juniper-informational?style=flat&logo=openjdk&logoColor=white&color=6aa6f8)
 
 ---
 
